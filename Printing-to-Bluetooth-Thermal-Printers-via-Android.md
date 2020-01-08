@@ -27,7 +27,7 @@ First, implement the `IPrintToPrinter` interface:
             prnMng.printStr("1-First line", 1, WoosimCmd.ALIGN_LEFT);
             prnMng.printStr("2-Second line", 1, WoosimCmd.ALIGN_LEFT);
             prnMng.printNewLine();
-            prnMng.printStr("Footer",1, WoosimCmd.ALIGN_CENTER);
+            prnMng.printStr("Footer", 1, WoosimCmd.ALIGN_CENTER);
         }
         ...
     }
@@ -36,7 +36,7 @@ Then, instantiate the print manager class to make the Bluetooth connection and t
 
     ...
     IPrintToPrinter testPrinter = new TestPrinter(this);
-    //The below command makes a connection to the printer and after successful connection issue the print command.
+    //The below command makes a connection to the printer and after successful connection issues the print command.
     mPrnMng = printerFactory.createPrnMng(this, blutoothAddr, testPrinter);
     ...
 
