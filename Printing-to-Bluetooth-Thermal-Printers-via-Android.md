@@ -6,7 +6,7 @@ package in your own project. Some notes about the project:
 
 * The app works with all ESC/POS commands friendly printers.
 * We have tested the app on Bixolon, Woosim, Sewoo, Baby and Rongta printers.
-* Based on the implementation the app should support almost all Bluetooth printers.
+* Based on the implementation, the app should support almost all Bluetooth printers.
 * If you find any printer that is not supported by the app then you need to extends the `WoosimPrnMng` class
   based on the unsupported printer documentations.
 * Besides English characters, the app also supports Farsi/Arabic characters.
