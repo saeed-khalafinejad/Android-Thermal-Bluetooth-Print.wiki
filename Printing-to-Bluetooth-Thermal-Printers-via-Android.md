@@ -10,9 +10,9 @@ package in your own project. Some notes about the project:
 * If you find any printer that is not supported by the app then you need to extends the `WoosimPrnMng` class
   based on the unsupported printer documentations.
 * Besides English characters, the app also supports Farsi/Arabic characters.
-* For other languages, based on the font installed on the device, you may need to implement your owner character mapper
+* For other languages, based on the font installed on the device, you need to implement your owner character mapper
   (Similar to the `WCharMapperCT42` class).
-* The library package is used in [Kasabeh Pocket Accounting Software](https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en) for printing invoices and person's transactions. see this
+* The printing library here is used in [Kasabeh Pocket Accounting Software](https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en) for printing invoices and person's transactions. see this
   Gist: [the application of the library package in a real project](https://gist.github.com/saeed-khalafinejad/d1ca60aca007474aa7b23f036113020d).
 
 # How to Print
