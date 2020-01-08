@@ -38,3 +38,7 @@ Then, instantiate the print manager class to make the Bluetooth connection and t
     mPrnMng = printerFactory.createPrnMng(this, blutoothAddr, testPrinter);
     ...
 
+# App Screenshot
+To test the app, just choose your printer brand and press the print button.
+
+![Android portable Bluetooth thermal printer app](http://opensource.kasabeh.org/images/Blutooth-portable-thermal-printer.png)
