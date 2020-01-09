@@ -51,4 +51,4 @@ Please contact us via Email or visit our websites for more information. Since th
 * [http://opensource.kasabeh.org](http://opensource.kasabeh.org)
 * [http://mobile.kasabeh.org](http://mobile.kasabeh.org)
 * [https://kasabeh.org](https://kasabeh.org)
-* Kasabeh Pocket Accounting on the CafeBazaar Iranian Android market: [https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en](https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en)
+* Kasabeh Pocket Accounting app on the CafeBazaar Iranian Android market: [https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en](https://cafebazaar.ir/app/ilia.anrdAcunt.ui?l=en)
